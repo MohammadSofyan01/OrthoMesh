@@ -1,4 +1,4 @@
-@"
+
 # OrthoMesh
 
 **3D Knee Bone Surface Reconstruction from Bi-Planar 2D X-Rays**
