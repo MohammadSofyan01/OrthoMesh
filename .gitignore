@@ -1,0 +1,24 @@
+@"
+# Large medical imaging data & raw meshes
+*.zip
+*.nii
+*.nii.gz
+*.DCM
+*.dcm
+*.obj
+*.glb
+knee_ct_data/
+
+# Python, Jupyter & IDE
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
+
+# Future FYP-2 model weights
+*.pt
+*.pth
+*.ckpt
+"@ | Out-File -FilePath .gitignore -Encoding utf8
